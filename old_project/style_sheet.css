@@ -1,0 +1,531 @@
+/* BEGIN DEFAULT STYLING APPLIED DIRECTLY TO HTML ELEMENTS */
+
+/* .hairspace {
+font-size: 2.5vw;
+} */
+
+a {
+    color: blue;
+    text-decoration: underline;
+}
+
+html { 
+    height: 100%; 
+    position: absolute; 
+    left: 0; 
+    top: 0; 
+    right: 0; 
+    bottom: 0; 
+    overflow: auto; 
+}
+
+body {
+    height: 100%; 
+    margin: 0px;
+    overflow: auto; 
+    background-color: black;
+    color: white;
+}
+
+h1 {
+    margin: 0px;
+    display:inline-block;
+    white-space: pre;
+}
+
+p {
+    margin: 0;
+    padding: 0;
+    mix-blend-mode: difference;
+}
+
+ol {
+    margin-top: 0;
+    margin-bottom: 2.025vw;
+    counter-reset: list;
+    list-style: none;
+    padding-left: 10vw;
+}
+
+li {
+    counter-increment: list;
+    position: relative;
+}
+
+li:before {
+    content: counter(list);
+    margin-right: 2vw;
+    position: absolute;
+    right: 100%;
+}
+
+pre {
+    margin: 0;
+    padding: 0px
+    /* display: inline-block; */
+}
+
+code {
+    padding: 0px;
+}
+
+/* END DEFAULT STYLING APPLIED DIRECTLY TO HTML ELEMENTS */
+/* BEGIN PROTECTED CLASS */
+
+.protected {
+    display: inline !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+/* END PROTECTED CLASS */
+/* BEGIN TOP MENU */
+
+.underline {
+    text-decoration: underline;
+}
+
+.top-text {
+    font-family: 'Arial';
+    font-size: 6vw;
+    font-weight: 400;
+}
+
+.top-text  h1 {
+    font-family: 'Arial';
+    font-size: 6vw;
+    font-weight: 400;
+}
+
+.top-text h1:hover {
+    font-family: 'Arial';
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+#top-menu {
+    /* border: 1px solid red; */
+    position: fixed;
+    z-index: 10;
+    top:0px;
+    width: 100vw;
+    display: grid;
+    grid-template-areas: "top-left top-right";
+    column-gap: 20px;
+    background: rgb(255,255,255);
+    background: linear-gradient(0deg, rgba(255,255,255,0) 0%, rgb(0, 0, 0) 100%);
+    /* text-shadow:
+        -1px -1px 0 white,
+        0   -1px 0 white,
+        1px -1px 0 white,
+        1px  0   0 white,
+        1px  1px 0 white,
+        0    1px 0 white,
+        -1px  1px 0 white,
+        -1px  0   0 white; */
+}
+
+#top-spacer {
+    /* background-color: orange; */
+    width: 100vw;
+    height: 7vw;
+}
+
+/* END TOP MENU */
+/* BEGIN TOP MENU OPTIONS */
+
+#hms-clock {
+    grid-area: top-left;
+    padding-left: 3.25vw;
+}
+
+#download {
+    /* background-color: green; */
+    grid-area: top-right;
+    padding-right: 3.25vw;
+}
+
+#download h1 {
+    text-align:right;
+    float: right;
+}
+
+/* END TOP MENU OPTIONS */
+/* BEGIN ABOUT POP-UP */
+
+.top_margin {
+    margin-top: 1vw;
+    position: relative;
+    z-index: 1000;
+}
+
+#x-out {
+    position: absolute;
+    left: 1vw;
+    display: inline-block;
+}
+
+#about {
+    position: fixed;
+    top: 5vh;
+    right: 4vw;
+    display: none;
+    color: black;
+    /* opacity: .5; */
+    /* background-color: red; */
+    background-color: white;
+    height: 54vw;
+    width: 92vw;
+    overflow: auto;
+    /* margin: auto; */
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 3.6vw;
+    /* line-height: 4.05; */
+    text-align: left;
+    z-index: 1000;
+    /* border-radius: 3vw; */
+    /* white-space: pre-line; */
+}
+
+#about-background {
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+    opacity: .25;
+    background-color: rgba(255,174,0,.25);
+    /* z-index: -1000; */
+    position: relative;
+    top: 0;
+    left: 0;
+}
+
+#about p {
+    padding-left: 1vw;
+    opacity: 1;
+    z-index: 1000;
+    position: static;
+}
+
+.about_indented {
+    margin-left: 8.95vw;
+}
+
+#dl {
+    margin-left: 9.95vw;
+    margin-bottom: 0;
+}
+
+#about ol p {
+    padding: 0;
+}
+
+#about::-webkit-scrollbar{
+    display: none;
+}
+
+/* END ABOUT POP-UP */
+/* BEGIN CSS GRID: ITEMS AND CONTAINER */
+
+.clock-container {
+    position: static;
+    /* border: 1px solid red; */
+}
+
+.clock-container-top {
+    position: static;
+    /* border: 1px solid rgb(0, 255, 153); */
+    width: 73vh;
+    margin: auto;
+    /* padding-bottom: 12vh; */
+}
+
+.city-vertical-container {
+    text-transform: uppercase;
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+    margin: auto;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.5vw;
+}
+
+.city-vertical-container p {
+    margin: 0px;
+}
+
+.main-text-container {
+    /* background-color: blue; */
+    font-family: Arial, Helvetica, sans-serif;
+    /* padding: 0px calc(100vw/24); */
+}
+
+.main-text-container p {
+    white-space: pre-wrap;
+    display: table-cell;
+    vertical-align: middle;
+    font-size: 5.8vw;
+    line-height: 6vw;
+    margin: 0;
+    min-width: 50vw;
+    padding-left: 3vw;
+}
+
+
+.time-item {grid-area: time;}
+.city-vertical-item-0 {grid-area: vert0;}
+.city-vertical-item-1 {grid-area: vert1;}
+.city-vertical-item-2{grid-area: vert2;}
+.city-vertical-item-3{grid-area: vert3;}
+.clock-item-0 {grid-area: clock0;}
+.clock-item-1 {grid-area: clock1;}
+.clock-item-2 {grid-area: clock2;}
+.clock-item-3 {grid-area: clock3;}
+.analog-clock {grid-area: analog-clock;}
+.main-text-item-1 {grid-area: txt1;}
+.main-text-item-2 {grid-area: txt2;}
+.main-text-item-3 {grid-area: txt3;}
+.code-items-0 {grid-area: code0;}
+.code-items-1 {grid-area: code1;}
+/* .vert-code-items-0 {grid-area: vertcode0;};
+.vert-code-items-1 {grid-area: vertcode1;}; */
+
+
+.grid-container-0 {
+    display: grid;
+    grid-template-areas: 
+    'vert0 clock0 clock0 clock0 clock0 clock0 clock0 clock0 clock0 clock0 clock0 time';
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+}
+
+.grid-container-1 {
+    display: grid;
+    grid-template-areas: 
+    'vert1 clock1 clock1 clock1 clock1 txt1 txt1 txt1 txt1 txt1 txt1 txt1';
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+}
+
+.grid-container-2 {
+    display: grid;
+    grid-template-areas: 
+    'txt2 txt2 txt2 txt2 txt2 txt2 txt2 clock2 clock2 clock2 clock2 vert2';
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+}
+
+.code-container {
+    display: grid;
+    grid-template-areas: 
+    'vert3 clock3 clock3 clock3 analog-clock analog-clock analog-clock code0 code0 code0 code0 vertcode0'
+    'txt3 txt3 txt3 txt3 txt3 txt3 txt3 code1 code1 code1 code1 vertcode1';
+    grid-template-columns: repeat(1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr);
+}
+
+/* END CSS GRID: ITEMS AND CONTAINER */
+/* BEGIN CLOCK AND CLOCK HANDS */
+
+.clock-test {
+    width: 100%;
+    height: 0%;
+    /* background-color:  #ffe100; */
+    /* border: 20px solid #ffe100; */
+    background: black;
+    /* background: linear-gradient(308deg, rgba(255,174,0,0) 20%, rgba(255,174,0,.75) 100%); */
+    border-radius: 50%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 100%;
+   /* transform: translate(50%, 50%); */
+    position: relative;
+    /* animation-name: fade-in;
+    animation-duration: 1.9s; */
+}
+.analog-clock-container {
+    /* width: 100%;
+    height: 0%; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background: #D9D7DD; */
+}
+
+.analog-wrap {
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 100%;
+    /* background-color: blue; */
+    display:flex;
+    }
+
+.analog-minute,
+.analog-hour {
+    position: absolute;
+    height: 8vw;
+    width: 2.5vw;
+    margin: auto;
+    top: -32%;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background: white;
+    transform-origin: bottom center;
+    transform: rotate(0deg);
+    /* box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.4); */
+    z-index: 1;
+    mix-blend-mode: difference;
+}
+
+.analog-minute {
+    position: absolute;
+    height: 12vw;
+    width: 2vw;
+    top: -48%;
+    left: 0;
+    background: white;
+    /* box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.4); */
+    transform: rotate(90deg);
+}
+
+.analog-second {
+    position: absolute;
+    height: 10vw;
+    width: 1.5vw;
+    margin: auto;
+    top: -40%;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    /* border-radius: 4px; */
+    background: white;
+    transform-origin: bottom center;
+    transform: rotate(180deg);
+    z-index: 1;
+    mix-blend-mode: difference;
+}
+
+.dot {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 2px;
+    height: 2px;
+    border-radius: 100px;
+    background: white;
+    /* border: 2px solid #1b1b1b; */
+    border-radius: 100px;
+    margin: auto;
+    z-index: 1;
+}
+
+/* @keyframes fade-in {
+    0% {opacity: 0;}
+    50% {opacity: 0;}
+    100% {opacity: 1;}
+} */
+
+canvas {
+    mix-blend-mode: difference;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    display: inline-block;
+    /* background-color: blue;
+    border-radius: 50%; */
+}
+
+.hand {
+    height: 100%;
+}
+
+#s {
+    /* background-image: linear-gradient(red, rgb(255, 0, 0)); */
+    z-index: 3;
+}
+
+#h {
+    /* background-image: linear-gradient(red, rgb(255, 0, 0)); */
+    /* background-image: linear-gradient(teal, yellow); */
+    z-index: 2;
+}
+
+/* END CLOCK AND CLOCK HANDS */
+/* BEGIN STYLING FOR ROTATED LETTERS IN TEXT */
+
+.seconds, .minutes, .hours {
+    display: inline-block;
+    transform-origin: 50% 55%;
+    background-color: transparent;
+    padding: 0px;
+    /* margin: 1px; */
+    mix-blend-mode: difference;
+}
+
+/* END STYLING FOR ROTATED LETTERS IN TEXT */
+/* BEGIN STYLING FOR CODE BOXES */
+pre code.hljs { 
+    padding: 0 !important;
+}
+
+code.hljs {
+    padding: 0 !important;
+}
+
+.code {
+    /* padding: .4rem; */
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.5vw;
+    border-radius: .3rem;
+    /* margin-right: 3.25vw; */
+    /* border: .5vw solid white; */
+    padding: 0px;
+    margin: auto;
+}
+/* END STYLING FOR CODE BOXES */
+/* BEGIN MEDIA QUERIES */
+
+@media screen and (max-width: 400px) {
+
+    .main-text-container p {
+        font-size: 10.25vw;
+        line-height: 9.8vw;
+        /* background-color: blanchedalmond; */
+    }
+
+    .clock-container-top {
+        width: 70vw;
+    }
+
+    .city-vertical-container {
+        font-size: 3vw;
+    }
+
+    .grid-container-1 {
+        display: grid;
+        grid-template-areas: 
+        'txt1 txt1 txt1 txt1 txt1 txt1 txt1 txt1 txt1 txt1 txt1 txt1'
+        'vert1 clock1 clock1 clock1 clock1 clock1 clock1 clock1 clock1 clock1 clock1 clock1'; 
+        grid-template-columns: repeat(1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr);
+    }
+
+    .grid-container-2 {
+        display: grid;
+        grid-template-areas: 
+        'txt2 txt2 txt2 txt2 txt2 txt2 txt2 txt2 txt2 txt2 txt2 txt2' 
+        'clock2 clock2 clock2 clock2 clock2 clock2 clock2 clock2 clock2 clock2 clock2 vert2';
+        grid-template-columns: repeat(1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr);
+    }
+
+    .code-container {
+        display: grid;
+        grid-template-areas: 
+        'vert3 clock3 clock3 clock3 analog-clock analog-clock analog-clock code0 code0 code0 code0 vertcode0'
+        'txt3 txt3 txt3 txt3 txt3 txt3 txt3 code1 code1 code1 code1 vertcode1';
+        grid-template-columns: repeat(1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr);
+    }
+}
+
+/* END MEDIA QUERIES */
+

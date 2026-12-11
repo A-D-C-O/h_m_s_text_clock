@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>hˍmˍs CLOCK</title>
+        <link href="style_sheet.css" rel="stylesheet" />
+        <script type="text/javascript" src="scripts.js" defer></script>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.8.0/build/styles/tomorrow-night-bright.min.css">
+        <script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.8.0/build/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script>
+    </head>
+    <body>
+        <!-- BEGIN POPUP -->
+        <div id="about" class="rotatable_elements">
+            <div class="top_margin">
+                <div id="x-out">
+                    <p>&#x2715</p>
+                </div>
+                <a class="about_indented" id="dl" href="hms/hms.zip" download>DOWNLOAD</a>
+                <ol>
+                    <li>Save the extenstion to a folder*</li>
+                    <li>Navigate to its folder & unzip
+                    <li>In Chrome, go to Window→Extensions**</li>
+                    <li>Click "Load unpacked"</li>
+                    <li>Navigate to the folder where you saved</li>
+                    <p>the extension & click "OK"</p>
+                    <li>Switch on the extension in Chrome</li>
+                    <li>Begin browsing to see it in action</li>
+                </ol>
+                    <p class="about_indented">*These instructions will save with your download</p>
+                    <p class="about_indented">**This extension works best in Chrome</p>
+            </div>
+        </div>
+        <!-- END POPUP -->
+        <!-- BEGIN TOP MENU -->
+        <div id="top-menu" class="rotatable_elements">
+            <div class="top-text" id="hms-clock">
+                <h1>hˍmˍs CLOCK⇣</h1>
+            </div>
+            <div class="top-text" id="download">
+                <h1>DOWNLOAD</h1>
+            </div>
+        </div>
+        <div id="top-spacer"></div>
+        <!-- END TOP MENU -->
+        <!-- BEGIN ZERO ROW -->
+        <div class="grid-container-0 rotatable_elements">
+            <div class="city-vertical-container city-vertical-item-0">
+                <p>NEW YORK</p>
+            </div>
+            <div class="clock-container-top clock-item-0">
+                <div class="clock-test"></div>
+            </div>
+            <div class="city-vertical-container time-item">
+                <p id="time"></p>
+            </div>
+        </div>
+        <!-- END ZERO ROW -->
+        <!-- BEGIN FIRST ROW -->
+        <div class="grid-container-1 rotatable_elements LONDON">
+            <div class="city-vertical-container city-vertical-item-1">
+                <p>LONDON</p>
+            </div>
+            <div class="clock-container clock-item-1">
+                <div class="clock-test"></div>
+            </div>
+            <div class="main-text-container main-text-item-1" id="scroll-destination">
+                <p>hˍmˍs CLOCK is…<br>a browser extension<br>that turns any online<br>text into a real-time<br>readable clock.</p>
+            </div>
+        </div>
+        <!-- END FIRST ROW -->
+        <!-- BEGIN SECOND ROW -->
+        <div class="grid-container-2 rotatable_elements TOKYO">
+            <div class="city-vertical-container city-vertical-item-2">
+                <p>TOKYO</p>
+            </div>
+            <div class="clock-container clock-item-2 rotatable_elements TOKYO">
+                <div class="clock-test rotatable_elements TOKYO"></div>
+            </div>
+            <div class="main-text-container main-text-item-2 section_container TOKYO">
+                <p>Iterating through<br>each text, it rotates<br>every "h" to the hour,<br>"m" to the minute<br>& "s" to the second.</p>
+            </div>
+        </div>
+        <!-- END SECOND ROW -->
+        <!-- BEGIN SCRIPTS FOR IMPORTING STYLED HTML CODE-->
+
+        <div class="code-container rotatable_elements AMSTERDAM">
+            <div class="city-vertical-container city-vertical-item-3">
+                <p>AMSTERDAM</p>
+            </div>
+            <div class="clock-container clock-item-3">
+                <div class="clock-test"></div>
+            </div>
+            <div class="analog-clock-container analog-clock">
+                <div class="analog-wrap">
+                    <span class="analog-hour"></span>
+                    <span class="analog-minute"></span>
+                    <span class="analog-second"></span>
+                    <!-- <span class="dot"></span> -->
+                </div>
+            </div>
+            <div class="code-items-0">
+                <button onclick='copy(this.id)' id="css">COPY</button>
+                <pre><code class="language-css code">
+    .seconds, .minutes, .hours {
+        display: inline-block;
+        transform-origin: 50% 55%;
+        background-color: transparent;
+        padding: 0px;
+        margin: 0px;
+    }
+                </code></pre>
+            </div>
+            <div class="city-vertical-container vert-code-items-0"><p>CSS</p></div>
+            <div class="code-items-1">
+                <button onclick='copy(this.id)' id="js">COPY</button>
+                <pre><code class="language-javascript code">
+function TextClocks() {
+
+    let allTexts = 
+    document.querySelectorAll(
+        "h1, h2, h3, h4, h5, h6, p, li, dt, dd"
+    );
+
+    for (let allText of allTexts) {
+
+        const list = {
+            's' : `&lt;span class=&quot;seconds&quot;&gt;s&lt;/span&gt;`,
+            'm' : `&lt;span class=&quot;minutes&quot;&gt;m&lt;/span&gt;`,
+            'h' : `&lt;span class=&quot;hours&quot;&gt;h&lt;/span&gt;`
+        }
+
+    allText.innerHTML = 
+    allText.innerText.replace(/[smh]/g, i => list[i]);
+    }
+}
+    
+function setRotation(hand, count) {
+    function now() {
+        let date = new Date();
+        if (hand === "seconds") {
+            return date.getSeconds();
+        } else if (hand === "minutes") {
+            return date.getMinutes();
+        } else {
+            let currentHour = date.getHours();
+            if (currentHour > 12) {
+                return currentHour - 12;
+            } else {
+                return currentHour;
+            }       
+        }
+    }
+
+    let currentTime = now(); 
+    let currentHand = 
+    document.getElementsByClassName(hand);
+    let minimum = 0; 
+    let maximum = count;
+    let newMinimum = 0; 
+    let newMaximum = 359; 
+    let normalized = 
+    (newMaximum - newMinimum) * 
+    [ (currentTime - minimum) / 
+    (maximum - minimum) ] + 
+    newMinimum;
+
+    for(i = 0; i &#60; currentHand.length; i++) {
+        currentHand[i].style.transform = 
+        `rotate(${normalized}deg)`;
+    }
+}
+    
+TextClocks();
+setRotation();
+setInterval(function(){ 
+        setRotation("seconds", 60);
+        setRotation("minutes", 60);
+        setRotation("hours", 12); 
+}, 1000);
+                    </code></pre> 
+            </div>
+            <div class="main-text-container main-text-item-3">
+<p>It performs this
+rotation by injecting
+a &lt;span&gt; around
+the targeted letters
+& running a script
+once every second
+to update the CSS 
+for each element 
+based on its class:
+("hours," "minutes" 
+or "seconds"). 
+
+Copy my code from 
+the right margin⇢ 
+visit my <a class="protected" href="https://github.com/A-D-C-O" target="_blank">GitHub</a> or 
+download & install
+the extension here.</p>
+<!-- <p>This project grew
+from an interest In
+"coextensive" design
+experiences. In other
+words, experiences</p> -->
+            </div>
+            <div class="city-vertical-container vert-code-items-1"><p>JAVASCRIPT</p></div>
+        </div>
+        <!-- END SCRIPTS FOR IMPORTING STYLED HTML CODE-->
+    </body>
+</html>
+
+<!-- how to add download function to mobile site -->
+<!-- pick cities -->
+<!-- pick colors -->
+<!-- pick texts -->
+<!-- hover state broken -->
+<!-- fix underlining on hms menu item when animated -->
+<!-- style spans of rotated text so tha the don't overlap -->
+<!-- add code copy feature -->
+<!-- fit first line onto screen -->

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>hˍmˍs CLOCK</title>
+        <link id="favicon" rel="icon" type="image/png" href="">
+        <link href="style_sheet.css" rel="stylesheet" />
+        <script type="text/javascript" src="scripts.js" defer></script>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.8.0/build/styles/tomorrow-night-bright.min.css">
+        <script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.8.0/build/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script>
+    </head>
+    <body>
+        <!-- BEGIN POPUP -->
+        <div id="about" class="rotatable_elements">
+            <div class="top_margin">
+                <div id="x-out">
+                    <p>&#x2715</p>
+                </div>
+                <a class="about_indented" id="dl" href="h_m_s_TEXT_CLOCK.zip" download>DOWNLOAD</a>
+                <ol>
+                    <li>Save the extenstion to a folder*</li>
+                    <li>Navigate to its folder & unzip
+                    <li>In Chrome, go to Window→Extensions**</li>
+                    <li>Click "Load unpacked"</li>
+                    <li>Navigate to the folder where you saved</li>
+                    <p>the extension & click "OK"</p>
+                    <li>Switch on the extension in Chrome</li>
+                    <li>Begin browsing to see it in action</li>
+                </ol>
+                    <p class="about_indented">*These instructions will save with your download</p>
+                    <p class="about_indented">**This extension works best in Chrome</p>
+            </div>
+        </div>
+        <!-- END POPUP -->
+        <!-- BEGIN TOP MENU -->
+        <div id="top-menu" class="rotatable_elements">
+            <a class="top-text" id="hms-clock" href="h_m_s_TEXT_CLOCK.zip" download>
+                <h1>h_m_s_TEXT_CLOCK.zip⤓</h1>
+            </a>
+        </div>
+        <div id="top-spacer"></div>
+        <!-- END TOP MENU -->
+        <!-- BEGIN ZERO ROW -->
+        <div class="grid-container-0 rotatable_elements">
+            <div class="city-vertical-container city-vertical-item-0">
+                <p>NEW YORK</p>
+            </div>
+            <div class="clock-container-top clock-item-0">
+                <div class="clock-test"></div>
+            </div>
+            <div class="city-vertical-container time-item">
+                <p id="time"></p>
+            </div>
+        </div>
+        <!-- END ZERO ROW -->
+        <!-- BEGIN FIRST ROW -->
+        <div class="grid-container-1 rotatable_elements LONDON">
+            <div class="city-vertical-container city-vertical-item-1">
+                <p>LONDON</p>
+            </div>
+            <div class="clock-container clock-item-1">
+                <div class="clock-test"></div>
+            </div>
+            <div class="main-text-container main-text-item-1" id="scroll-destination">
+                <p>hˍmˍs CLOCK is a<br>browser extension<br>that turns any online<br>text into a real-time<br>readable clock.</p>
+            </div>
+        </div>
+        <!-- END FIRST ROW -->
+        <!-- BEGIN SECOND ROW -->
+        <div class="grid-container-2 rotatable_elements TOKYO">
+            <div class="city-vertical-container city-vertical-item-2">
+                <p>TOKYO</p>
+            </div>
+            <div class="clock-container clock-item-2 rotatable_elements TOKYO">
+                <div class="clock-test rotatable_elements TOKYO"></div>
+            </div>
+            <div class="main-text-container main-text-item-2 section_container TOKYO">
+                <p>Iterating through<br>each text, it rotates<br>every "h" to the hour,<br>"m" to the minute<br>& "s" to the second.</p>
+            </div>
+        </div>
+        <!-- END SECOND ROW -->
+        <!-- BEGIN SCRIPTS FOR IMPORTING STYLED HTML CODE-->
+
+        <div class="code-container rotatable_elements NAIROBI">
+            <div class="city-vertical-container city-vertical-item-3">
+                <p>NAIROBI</p>
+            </div>
+            <div class="clock-container clock-item-3">
+                <div class="clock-test"></div>
+            </div>
+            <div class="main-text-container main-text-item-3">
+                <p>Reading a text and reading the time are now the same activity. You no longer need to look away from your online reading to know the time.</p>
+            </div>
+        </div>
+        <!-- END SCRIPTS FOR IMPORTING STYLED HTML CODE-->
+    </body>
+</html>
+
+<!-- how to add download function to mobile site -->
+<!-- pick cities -->
+<!-- pick colors -->
+<!-- pick texts -->
+<!-- hover state broken -->
+<!-- fix underlining on hms menu item when animated -->
+<!-- style spans of rotated text so tha the don't overlap -->
+<!-- add code copy feature -->
+<!-- fit first line onto screen -->
